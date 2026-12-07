@@ -166,8 +166,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/libical/libical.git",
-                    "tag": "v4.0.8",
-                    "commit": "db6945e79fc39e6b14c1f8450130ba18c6a1ae91",
+                    "tag": "v4.0.9",
+                    "commit": "5eb029ec372abf567babddda1ed2ae1d53894465",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
@@ -350,8 +350,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/freeswitch/sofia-sip.git",
-                    "tag": "v1.13.19",
-                    "commit": "6dce59d35535e6dd3945c7b0f76dbf1ba884202d",
+                    "tag": "v1.13.20",
+                    "commit": "32d723dd1877f00ac8fa119b2544a97c460593e2",
                     "x-checker-data": {
                         "type": "git",
                         "version-scheme": "semantic"
